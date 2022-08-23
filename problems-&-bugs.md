@@ -18,6 +18,6 @@ viewport-fit 默认有3个值：
 new Date() 会出错
 
 ### 3. 滚动穿透问题
-*使用overflow: hidden对ios某些低版本不好使
+* 使用overflow: hidden对ios某些低版本不好使
 
 

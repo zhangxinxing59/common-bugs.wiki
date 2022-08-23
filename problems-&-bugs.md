@@ -1,0 +1,14 @@
+### 1. 【ios安全区问题】ios页面底部有一个黑色的横杠，会挡住操作区，怎么适配呢？
+推荐使用苹果官方推出的css适配函数env()、constant()函数，在操作区加入间隔，示例如下：   
+````
+padding-bottom: constant(safe-area-inset-bottom); /*兼容 IOS<11.2*/
+padding-bottom: env(safe-area-inset-bottom); /*兼容 IOS>11.2*/
+````
+另外需要将viewport设置为cover，env和constant才能生效
+````
+<meta name="viewport" content="width=device-width,initial-scale=1.0,viewport-fit=cover">
+````
+viewport-fit 默认有3个值：
+* contain：可视窗口完全包含网页内容（左图）
+* cover：网页内容完全覆盖可视窗口（右图）
+* auto：默认值，此值不影响初始布局视图端口，并且整个web页面都是可查看的。

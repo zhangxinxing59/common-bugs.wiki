@@ -18,6 +18,20 @@ viewport-fit 默认有3个值：
 new Date() 会出错
 
 ### 3. 滚动穿透问题
-* 使用overflow: hidden对ios某些低版本不好使
+* 使用overflow: hidden，对ios某些低版本不好使，目前看是ios13.6之后是好使的。ios各个版本覆盖率查询官网https://developer.apple.com/support/app-store/
+````css
+.noscroll{
+    // position: fixed; // 新版本不用了
+    overflow: hidden;
+}
+````
+````js
+function showModel() {
+  document.body.classList.add('noscroll')
+}
+function hideModel() {
+  document.body.classList.remove('noscroll')
+}
+````
 
 

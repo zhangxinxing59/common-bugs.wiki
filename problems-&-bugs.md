@@ -17,7 +17,7 @@ viewport-fit 默认有3个值：
 苹果手机不能识别2019-10-08的时间格式，需要改成2019/10/08这种格式
 new Date() 会出错
 
-### 3. 滚动穿透问题
+### 3. 【ios Android都存在滚动穿透问题】
 * 使用overflow: hidden，对ios某些低版本不好使，目前看是ios13.6之后是好使的。ios各个版本覆盖率查询官网https://developer.apple.com/support/app-store/
 ````css
 .noscroll{

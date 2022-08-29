@@ -33,5 +33,7 @@ function hideModel() {
   document.body.classList.remove('noscroll')
 }
 ````
+弹出层会有滚动不好使的问题，慢慢滚或者拖动，会导致滚不动的问题，
+解决方案是将内容区动态高度，变为写死高度：max-height：70vh  --->  height：70vh
 
 

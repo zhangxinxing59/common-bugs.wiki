@@ -36,4 +36,16 @@ function hideModel() {
 弹出层会有滚动不好使的问题，慢慢滚或者拖动，会导致滚不动的问题，
 解决方案是将内容区动态高度，变为写死高度：max-height：70vh  --->  height：70vh
 
+### 4. 【tabindex属性导致outline高亮问题】
+给div赋tabindex属性时会默认带上浏览器的css样式，可以通过重置outline解决
+````css
+:focus {
+    outline: -webkit-focus-ring-color auto 1px;
+}
+// 解决方案
+:focus {
+    outline: none;
+}
+````
+
 
